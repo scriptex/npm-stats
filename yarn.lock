@@ -20,10 +20,10 @@
     hashery "^1.5.1"
     keyv "^5.6.0"
 
-"@davidwells/dx-args@0.2.2":
-  version "0.2.2"
-  resolved "https://registry.yarnpkg.com/@davidwells/dx-args/-/dx-args-0.2.2.tgz#b2709c4932ef49c7498292bbc16977d10a6e0074"
-  integrity sha512-IrYO/reKy4EIa/gl0YSaF7lgGpQ3M2TJsDKgfKMj3qOCRoUIJVzMmvHNcft4lngTb3oS+Z2tKn1jQjDVbagOxg==
+"@davidwells/dx-args@0.3.0":
+  version "0.3.0"
+  resolved "https://registry.yarnpkg.com/@davidwells/dx-args/-/dx-args-0.3.0.tgz#4b1c79ae3418ac8d2fa59ca5c782a65159fa3e62"
+  integrity sha512-gVkO5siJcxp1J2JeSccbtM7X/tTfJwNz4kvH5UB1/hWnzgZCziIvD+Rm6VXR0tCuKNWYeDI0Z3dSzvRXDFXbUg==
   dependencies:
     is-glob "^4.0.3"
     is-valid-path "^0.1.1"
@@ -301,10 +301,10 @@
   resolved "https://registry.yarnpkg.com/@types/markdown-magic/-/markdown-magic-1.0.4.tgz#bf51e0323751b9783b6a765cd26c7a1f7be05b99"
   integrity sha512-yA3KzopRgqpBFWxQqgeSdEYGjoSQwS8ZrMjCyypCvyApTRGvCl9/XHgVT6pwjTxE35x+YXX8rEqC1bwg+ZSw1Q==
 
-"@types/node@26.6.6":
-  version "26.6.6"
-  resolved "https://registry.yarnpkg.com/@types/node/-/node-26.6.6.tgz#9ed7b5817e728ed9216ef7c5b7d373fe3b777104"
-  integrity sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==
+"@types/node@26.6.11":
+  version "26.6.11"
+  resolved "https://registry.yarnpkg.com/@types/node/-/node-26.6.11.tgz#17799a1ddc1edfc99222a906a0952b3c9be8794a"
+  integrity sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==
   dependencies:
     undici-types "~8.9.0"
 
@@ -682,18 +682,18 @@ comment-block-parser@1.6.4:
     mri "^1.2.0"
     oparser "^3.1.1"
 
-comment-block-replacer@0.1.24:
-  version "0.1.24"
-  resolved "https://registry.yarnpkg.com/comment-block-replacer/-/comment-block-replacer-0.1.24.tgz#ef150b163454d4952bd85fd00e36129c9a09bf72"
-  integrity sha512-Zwnewk8TLf2OKBn8F4QuWh38+WCzqxd+20rWMGJvyF6jiqzon/mnx3jOJqoV64uUsx9wE6fca4PV5U+AUdhQ0g==
+comment-block-replacer@0.1.25:
+  version "0.1.25"
+  resolved "https://registry.yarnpkg.com/comment-block-replacer/-/comment-block-replacer-0.1.25.tgz#e0146bf0a109393b2bd0c419f4ef4105dacb11b4"
+  integrity sha512-hXsEuwDeub5k1VEhZIdGo/mdtJN7JnmoNwy2lNpwRJv/IGBL+kIymfhK6Hvw0gHxLqlu2lIkc7uuWO7mvbgvcA==
   dependencies:
-    comment-block-transformer "0.8.5"
+    comment-block-transformer "0.8.6"
     is-valid-path "^0.1.1"
 
-comment-block-transformer@0.8.5:
-  version "0.8.5"
-  resolved "https://registry.yarnpkg.com/comment-block-transformer/-/comment-block-transformer-0.8.5.tgz#4b30e694f39a97634556c55f4e9fdb8f7b14795c"
-  integrity sha512-AhUKknBQ+d5dbloJlW48oE1C/6i+tKfRyKCPJk+vJOkdNcn1K9ZlhTXBMPqPOp2R285NxMDoHsm187C43FawHQ==
+comment-block-transformer@0.8.6:
+  version "0.8.6"
+  resolved "https://registry.yarnpkg.com/comment-block-transformer/-/comment-block-transformer-0.8.6.tgz#c0aea74ebedec19714fb7a0e1ebd10a9c301f750"
+  integrity sha512-QDPe3vdPQIjti08cbThCij5zUB72aigDj/9PHD93EmMsS6htAvlO8Y81cVH8BZ+jHB4gZLP8dUWbdl0eC0gOOg==
   dependencies:
     comment-block-parser "1.6.4"
 
@@ -991,10 +991,10 @@ escape-string-regexp@^4.0.0:
   resolved "https://registry.yarnpkg.com/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz#14ba83a5d373e3d311e5afca29cf5bfad965bf34"
   integrity sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==
 
-eslint-config-prettier@10.1.8:
-  version "10.1.8"
-  resolved "https://registry.yarnpkg.com/eslint-config-prettier/-/eslint-config-prettier-10.1.8.tgz#15734ce4af8c2778cc32f0b01b37b0b5cd1ecb97"
-  integrity sha512-82GZUjRS0p/jganf6q1rEO25VSoHH0hKPCTrgillPjdI/3bgBhAE1QzHrHTizjpRvy6pGAvKjDJtk2pF9NDq8w==
+eslint-config-prettier@10.1.9:
+  version "10.1.9"
+  resolved "https://registry.yarnpkg.com/eslint-config-prettier/-/eslint-config-prettier-10.1.9.tgz#748a96b6537d6dae9580b29e26014c4fbe791faa"
+  integrity sha512-JnOR0K4u67CWOiSS3vaduGlLUWS32lGiyglMIV6AyvK9DBRpS+QhR2ESKaUe2eWGRsdVmrxy77yaOk2hzDa4Bg==
 
 eslint-import-resolver-node@^0.3.9:
   version "0.3.9"
@@ -1737,17 +1737,17 @@ lru-queue@^0.1.0:
   dependencies:
     es5-ext "~0.10.2"
 
-markdown-magic@4.11.0:
-  version "4.11.0"
-  resolved "https://registry.yarnpkg.com/markdown-magic/-/markdown-magic-4.11.0.tgz#e810e620f8984c3c465a4de3059db802ced8b7a3"
-  integrity sha512-GTdLzcvFZ/07V0cA7G6/7c9cPLX7M4WBJD8aIhIdfPHnv6l36I5fSc+Fx6O9wtnJG0P9+jSeA3W8C14zAyWpDA==
+markdown-magic@4.11.1:
+  version "4.11.1"
+  resolved "https://registry.yarnpkg.com/markdown-magic/-/markdown-magic-4.11.1.tgz#1d1e4e1d32fa37b0cbefd0654889dd96a8b73e34"
+  integrity sha512-mVW8TICYeJzNozPgSurnqqA98NPyBGlI3oSHr9WJhpkgWc/0x2DKJH4/eNfnSp/91CRkSFaF4B7qzG6mhZyRhg==
   dependencies:
-    "@davidwells/dx-args" "0.2.2"
+    "@davidwells/dx-args" "0.3.0"
     "@davidwells/md-utils" "0.0.53"
     color-convert "^2.0.1"
     comment-block-parser "1.6.4"
-    comment-block-replacer "0.1.24"
-    comment-block-transformer "0.8.5"
+    comment-block-replacer "0.1.25"
+    comment-block-transformer "0.8.6"
     globrex "^0.1.2"
     gray-matter "^4.0.3"
     is-glob "^4.0.3"
