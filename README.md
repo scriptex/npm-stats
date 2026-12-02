@@ -28,7 +28,7 @@
 ## Downloads
 
 <!-- Please do not modify this auto generated content -->
-<!-- AUTO-GENERATED-CONTENT:START (customTransform) -->
+<!-- docs customTransform -->
 | Name                                                                                     | Downloads   |
 | ---------------------------------------------------------------------------------------- | ----------- |
 | [@three11/accordion](https://www.npmjs.com/package/@three11/accordion)                   | 1823        |
@@ -51,7 +51,7 @@
 | [html-head-component](https://www.npmjs.com/package/html-head-component)                 | 11028       |
 | [html5-form-validator](https://www.npmjs.com/package/html5-form-validator)               | 9517        |
 | [introscroll](https://www.npmjs.com/package/introscroll)                                 | 9469        |
-| [itcss](https://www.npmjs.com/package/itcss)                                             | 0           |
+| [itcss](https://www.npmjs.com/package/itcss)                                             | 11692       |
 | [itscss](https://www.npmjs.com/package/itscss)                                           | 13033       |
 | [lastfm-ts-api](https://www.npmjs.com/package/lastfm-ts-api)                             | 38928       |
 | [localga](https://www.npmjs.com/package/localga)                                         | 9877        |
@@ -71,6 +71,7 @@
 | [svg-symbol-sprite](https://www.npmjs.com/package/svg-symbol-sprite)                     | 3516880     |
 | [svg64](https://www.npmjs.com/package/svg64)                                             | 1826126     |
 | [svgo-add-viewbox](https://www.npmjs.com/package/svgo-add-viewbox)                       | 300450      |
+| [svgo-bimi](https://www.npmjs.com/package/svgo-bimi)                                     | 1738        |
 | [svgo-viewbox](https://www.npmjs.com/package/svgo-viewbox)                               | 35426       |
 | [touchsweep](https://www.npmjs.com/package/touchsweep)                                   | 56586       |
 | [typed-usa-states](https://www.npmjs.com/package/typed-usa-states)                       | 1160151     |
@@ -78,8 +79,8 @@
 | [webpack-mpa](https://www.npmjs.com/package/webpack-mpa)                                 | 2705        |
 | [webpack-mpa-next](https://www.npmjs.com/package/webpack-mpa-next)                       | 1663        |
 | [webpack-mpa-ts](https://www.npmjs.com/package/webpack-mpa-ts)                           | 1342        |
-| **Sum**                                                                                  | **7251774** |
-<!-- AUTO-GENERATED-CONTENT:END -->
+| **Sum**                                                                                  | **7265204** |
+<!-- /docs -->
 
 ## License
 

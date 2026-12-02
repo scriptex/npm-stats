@@ -27,7 +27,8 @@
 		"prettier:mjs": "prettier *.mjs --list-different",
 		"prettier": "yarn prettier:ts && yarn prettier:mjs",
 		"lint": "eslint",
-		"tsc": "tsc --noEmit --skipLibCheck"
+		"tsc": "tsc --noEmit --skipLibCheck",
+		"ci": "yarn prettier && yarn lint && yarn tsc && yarn start"
 	},
 	"dependencies": {
 		"markdown-magic": "4.11.1",
@@ -47,7 +48,7 @@
 		"globals": "17.15.0",
 		"prettier": "3.10.1",
 		"tsx": "4.23.15",
-		"typescript": "5.9.3"
+		"typescript": "6.0.3"
 	},
 	"private": true,
 	"stats": {

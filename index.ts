@@ -2,7 +2,6 @@ import { randomBytes } from 'node:crypto';
 import { writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 
-// @ts-expect-error Seems the type definitions are wrong here
 import { markdownMagic } from 'markdown-magic';
 import { markdownTable } from 'markdown-table';
 
@@ -67,6 +66,7 @@ const names = [
 	'svg-symbol-sprite',
 	'svg64',
 	'svgo-add-viewbox',
+	'svgo-bimi',
 	'svgo-viewbox',
 	'touchsweep',
 	'typed-usa-states',
@@ -113,7 +113,7 @@ async function fetchPackageDownloads(name: string, maxRetries = 3) {
 
 			return count;
 		} catch (err: unknown) {
-			const delay = 1000 * Math.pow(2, attempt - 1) + randomFloat() * 500;
+			const delay = 2000 * Math.pow(2, attempt - 1) + randomFloat() * 500;
 
 			if (err instanceof Error) {
 				console.warn(`⏳ [${name}] Retry ${attempt}/${maxRetries} in ${Math.round(delay)}ms (${err.message})`);
@@ -159,8 +159,7 @@ badgeConfig.message = `${sum} Downloads`;
 
 writeFileSync('./badge.json', JSON.stringify(badgeConfig, null, 2));
 
-markdownMagic(join(__dirname, 'README.md'), {
-	matchWord: 'AUTO-GENERATED-CONTENT',
+await markdownMagic(join(__dirname, 'README.md'), {
 	transforms: {
 		customTransform: () => markdownTable([['Name', 'Downloads'], ...mappedStats, ['**Sum**', `**${sum}**`]])
 	}
