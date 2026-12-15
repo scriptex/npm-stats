@@ -37,7 +37,7 @@
 	"devDependencies": {
 		"@eslint/js": "10.0.1",
 		"@types/markdown-magic": "1.0.4",
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"@typescript-eslint/eslint-plugin": "8.74.0",
 		"@typescript-eslint/parser": "8.74.0",
 		"eslint": "10.16.0",
@@ -46,8 +46,8 @@
 		"eslint-plugin-perfectionist": "5.14.0",
 		"eslint-plugin-promise": "7.3.0",
 		"globals": "17.15.0",
-		"prettier": "3.10.1",
-		"tsx": "4.23.15",
+		"prettier": "3.10.3",
+		"tsx": "4.23.16",
 		"typescript": "6.0.3"
 	},
 	"private": true,
