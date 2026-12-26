@@ -16,7 +16,7 @@ jobs:
             - name: 'Code Quality'
               run: |
                   node -v
-                  yarn
+                  yarn install --ignore-scripts --frozen-lockfile
                   yarn prettier
                   yarn lint
                   yarn tsc
