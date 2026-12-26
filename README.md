@@ -1,7 +1,6 @@
 [![Github Build](https://github.com/scriptex/npm-stats/workflows/Sync/badge.svg)](https://github.com/scriptex/npm-stats/actions?query=workflow%3ABuild)
 [![Codacy Badge](https://app.codacy.com/project/badge/Grade/34d3d75710534dc6a38c3584a1dcd068)](https://www.codacy.com/gh/scriptex/npm-stats/dashboard?utm_source=github.com&utm_medium=referral&utm_content=scriptex/npm-stats&utm_campaign=Badge_Grade)
 [![CodeFactor Badge](https://www.codefactor.io/repository/github/scriptex/npm-stats/badge)](https://www.codefactor.io/repository/github/scriptex/npm-stats)
-[![DeepScan grade](https://deepscan.io/api/teams/3574/projects/5257/branches/40799/badge/grade.svg)](https://deepscan.io/dashboard#view=project&tid=3574&pid=5257&bid=40799)
 [![Analytics](https://ga-beacon.atanas.info/api/analytics?account=UA-83446952-1&page=github.com/scriptex/npm-stats&pixel)](https://github.com/scriptex/npm-stats/)
 
 # NPM Stats
@@ -29,6 +28,7 @@
 
 <!-- Please do not modify this auto generated content -->
 <!-- docs customTransform -->
+
 | Name                                                                                     | Downloads   |
 | ---------------------------------------------------------------------------------------- | ----------- |
 | [@three11/accordion](https://www.npmjs.com/package/@three11/accordion)                   | 1930        |
@@ -80,6 +80,7 @@
 | [webpack-mpa-next](https://www.npmjs.com/package/webpack-mpa-next)                       | 2126        |
 | [webpack-mpa-ts](https://www.npmjs.com/package/webpack-mpa-ts)                           | 1692        |
 | **Sum**                                                                                  | **7297959** |
+
 <!-- /docs -->
 
 ## License
