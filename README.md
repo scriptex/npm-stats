@@ -28,7 +28,6 @@
 
 <!-- Please do not modify this auto generated content -->
 <!-- docs customTransform -->
-
 | Name                                                                                     | Downloads   |
 | ---------------------------------------------------------------------------------------- | ----------- |
 | [@three11/accordion](https://www.npmjs.com/package/@three11/accordion)                   | 1930        |
@@ -80,7 +79,6 @@
 | [webpack-mpa-next](https://www.npmjs.com/package/webpack-mpa-next)                       | 2126        |
 | [webpack-mpa-ts](https://www.npmjs.com/package/webpack-mpa-ts)                           | 1692        |
 | **Sum**                                                                                  | **7297959** |
-
 <!-- /docs -->
 
 ## License
