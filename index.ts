@@ -136,7 +136,7 @@ const data = [];
 
 for (const name of names) {
 	const count = await fetchPackageDownloads(name);
-	const delay = 1500 + randomFloat() * 500;
+	const delay = 2500 + randomFloat() * 500;
 
 	data.push({ count, name });
 
